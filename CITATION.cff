@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this workflow in your research, please cite the repository release."
+title: "gmxMMPBSA Last-10-ns Explicit Decomposition Workflow for Pre-fitted GROMACS Trajectories"
+type: software
+authors:
+  - family-names: "İstifli"
+    given-names: "Erman Salih"
+version: 1.0.0
+date-released: 2026-07-25
+license: MIT
+keywords:
+  - GROMACS
+  - gmx_MMPBSA
+  - MM-GBSA
+  - molecular dynamics
+  - binding free energy
+  - per-residue decomposition
+  - computational drug discovery
